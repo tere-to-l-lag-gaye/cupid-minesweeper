@@ -51,7 +51,7 @@ function drawhomescreen()
 end
 
 
-function pressed(x,y,button)
+function homepressed(x,y,button)
 	if button==1 then
 		if x<610 or x>1310 then return end
 		if y>=300 and y<=450 then

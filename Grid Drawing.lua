@@ -4,10 +4,10 @@ function drawgrid()
 	local gridlength=#grid[1]
 
 
-	xoff=(1920-720-3*(gridlength-1))/2
-	yoff=(1080-720-3*(gridheight-1))/2
-	xsize=720/gridlength
-	ysize=720/gridheight
+	local xoff=(1920-720-3*(gridlength-1))/2
+	local yoff=(1080-720-3*(gridheight-1))/2
+	local xsize=720/gridlength
+	local ysize=720/gridheight
 	-- print(yoff)
 	love.graphics.setBackgroundColor(0,0,0)
 	-- if #grid==9 then

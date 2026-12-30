@@ -12,7 +12,7 @@ function buildgrid()
 		end
 	table.insert(grid,row)
 	end
-	bomblimit=4
+	local bomblimit=4
 	if #grid==16 then bomblimit=5 end
 	if #grid==30 then bomblimit=6 end
 	if #grid>30 then bomblimit=6 end
